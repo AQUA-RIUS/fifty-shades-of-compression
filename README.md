@@ -44,9 +44,11 @@ Coming soon:
 Diemo Schwarz, Remi Mignot, Come Peladeau, Haoran Sun, Etienne Demoulin, Geoffroy Peeters, Hichem Maaref, and Dominique Fourer.
 Fifty Shades of Compression: Interactive Navigation in Dynamic Range Compression Plugins.
 Sound and Music Computing Conference (SMC), Zagreb, Nov. 2026.
+https://hal.science/hal-05858197
 
 D. Schwarz, R. Mignot, C. Peladeau, H. Sun, E. Demoulin, G. Peeters, H. Maaref, and D. Fourer, “Fifty shades of compression dataset,” Jul. 2026.
-
+https://zenodo.org/records/21383068
+ 
 ## Affiliations
 
 STMS Lab, Ircam, Sorbonne Université, CNRS, Ministère de la Culture
